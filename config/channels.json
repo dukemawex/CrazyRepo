@@ -1,0 +1,47 @@
+[
+  {
+    "name": "tech",
+    "display_name": "Tech",
+    "query": "technology OR artificial intelligence OR cybersecurity",
+    "firecrawl_query": "latest technology artificial intelligence cybersecurity news",
+    "disclaimer": "Technology details can change; verify claims with the linked source.",
+    "background": "#101D42",
+    "accent": "#55D6BE"
+  },
+  {
+    "name": "science",
+    "display_name": "Science",
+    "query": "science OR space OR research",
+    "firecrawl_query": "latest science space research news",
+    "disclaimer": "This summary is limited to the linked headline; verify claims with the source.",
+    "background": "#231942",
+    "accent": "#9F86C0"
+  },
+  {
+    "name": "finance",
+    "display_name": "Finance",
+    "query": "finance OR markets OR economy",
+    "firecrawl_query": "latest finance markets economy news",
+    "disclaimer": "This is general news, not financial advice.",
+    "background": "#17352B",
+    "accent": "#FFCA3A"
+  },
+  {
+    "name": "health",
+    "display_name": "Health",
+    "query": "health OR medicine OR public health",
+    "firecrawl_query": "latest health medicine public health news",
+    "disclaimer": "This is general news, not medical advice; consult a qualified professional.",
+    "background": "#3A1C2D",
+    "accent": "#FF8FA3"
+  },
+  {
+    "name": "motivation",
+    "display_name": "Motivation",
+    "query": "motivation OR personal development OR productivity",
+    "firecrawl_query": "latest motivation personal development productivity news",
+    "disclaimer": "General information only; individual results and circumstances vary.",
+    "background": "#3B2514",
+    "accent": "#FF924C"
+  }
+]
