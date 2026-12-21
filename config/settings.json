@@ -1,0 +1,15 @@
+{
+  "DRY_RUN": true,
+  "PUBLISH_PRIVACY": "private",
+  "REQUIRE_HUMAN_APPROVAL": true,
+  "MAX_REVISION_ROUNDS": 1,
+  "VIDEOS_PER_CHANNEL": 5,
+  "TREND_PROVIDER": "auto",
+  "SCRIPT_PROVIDER": "template",
+  "TTS_PROVIDER": "piper",
+  "VIDEO_WIDTH": 1080,
+  "VIDEO_HEIGHT": 1920,
+  "VIDEO_FPS": 24,
+  "MIN_VIDEO_SECONDS": 5,
+  "MAX_VIDEO_SECONDS": 60
+}
